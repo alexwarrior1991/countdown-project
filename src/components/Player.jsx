@@ -4,11 +4,12 @@ export default function Player() {
 
     const playerName = useRef();
 
-    const [enteredPlayerName, setEnteredPlayerName] = useState('');
+    const [enteredPlayerName, setEnteredPlayerName] = useState(null);
 
 
     const handleClick = () => {
         setEnteredPlayerName(playerName.current.value);
+        playerName.current.value = '';
     }
 
     return (
